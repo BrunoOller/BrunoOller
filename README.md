@@ -12,7 +12,11 @@
 <br clear="both">
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BrunoOller/BrunoOller/output/snake.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrunoOller/BrunoOller/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrunoOller/BrunoOller/output/snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/BrunoOller/BrunoOller/output/snake.svg">
+  </picture>
 </div>
 
 <div>
