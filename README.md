@@ -46,3 +46,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/BrunoOller/BrunoOller/output/snake.svg" alt="Snake animation" />
 </div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/BrunoOller/BrunoOller/pacman-output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" />
+</div>
