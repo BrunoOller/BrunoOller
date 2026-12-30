@@ -16,6 +16,13 @@
   <img width="15" />
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="30" alt="javascript logo" />
   <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />
+  <img width="15" />
+  <br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo" />
+  <img width="15" />
+  <img src="https://skillicons.dev/icons?i=figma" height="30" alt="figma logo" />
+  <img width="15" />
   <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="mysql logo" />
   <img width="15" />
   <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo" />
@@ -27,10 +34,6 @@
   <a href="mailto:brunobrunelli4@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=f30000&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="gmail logo" />
   </a>
-  <a href="https://www.instagram.com/eubrtrust/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=ff405f&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="instagram logo" />
-  </a>
-  <br>
   <a href="https://www.linkedin.com/in/brunoobrunelli/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077f5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo" />
   </a>
