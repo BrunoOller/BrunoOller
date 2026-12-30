@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="48" viewBox="0 0 560 48">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#2f81f7">
+        <animate attributeName="stop-color" values="#2f81f7;#3fb950;#a371f7;#2f81f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#3fb950">
+        <animate attributeName="stop-color" values="#3fb950;#a371f7;#2f81f7;#3fb950" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a371f7">
+        <animate attributeName="stop-color" values="#a371f7;#2f81f7;#3fb950;#a371f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <style>
+    .titulo { font-family: 'Segoe UI', Arial, sans-serif; font-size: 27px; font-weight: 700; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+  <text class="titulo" x="0" y="32" fill="url(#grad)">Opa, eu sou o Bruno Oller Brunelli!<tspan class="cursor" fill="#3fb950">▌</tspan></text>
+</svg>
