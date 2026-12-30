@@ -18,9 +18,9 @@
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />
   <img width="15" />
-  <br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo" />
   <img width="15" />
+  <br>
   <img src="https://skillicons.dev/icons?i=figma" height="30" alt="figma logo" />
   <img width="15" />
   <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="mysql logo" />
